@@ -1,6 +1,6 @@
-using System.Diagnostics;
 using GattDemo.Models;
 using Microsoft.AspNetCore.Mvc;
+using System.Diagnostics;
 
 namespace GattDemo.Controllers
 {
@@ -19,6 +19,11 @@ namespace GattDemo.Controllers
         }
 
         public IActionResult Privacy()
+        {
+            return View();
+        }
+
+        public IActionResult About()
         {
             return View();
         }
